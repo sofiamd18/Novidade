@@ -1,0 +1,80 @@
+body{
+    background-color:rgb(44, 26, 4) ;
+    font-family: 'Brush Script MT, Brush Script Std, cursive';
+    text-align: center;
+    margin-top: 5px;
+}
+header{
+    color:rgb(112, 67, 97);
+    font-family: URW Chancery L, cursive;
+    font-size: 10ch;
+}
+main{
+    color: azure;
+    font-family: Jazz LET, fantasy;
+    font-size: 3ch;
+}
+footer{
+    color: azure;
+    font-family: Jazz LET, fantasy;
+    font-size: 3ch;
+}
+a{
+    color: antiquewhite;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-style: oblique;
+    font-size:medium;
+};
+
+h2{
+    color:rgb(112, 67, 97);
+    font-family: URW Chancery L, cursive;
+    font-size: 5ch;
+}
+
+h2{
+    color: rgb(112, 67, 97);
+    font-family: URW Chancery L, cursive;
+    font-size:4ch;
+}
+
+main{
+    color:antiquewhite;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-style: oblique;
+    font-size:medium;
+}
+
+h3{
+    color:antiquewhite;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-style: oblique;
+    font: size 3ch;;
+
+
+}
+button{
+    background-color: antiquewhite;
+    color: rgb(44, 26, 4);
+    padding: 10px 20px;
+    border: 20cm color black;
+}
+.card{
+    background-color: antiquewhite;
+    color: rgb(44, 26, 4);
+    border: 20cm color black;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.card{
+    background-color: antiquewhite;
+    width: 200px;
+    padding: 20px;
+    margin: 20 px auto;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px gray;
+    transition: 0.3s;
+}
+.card:hover{
+    transform: scale(1.05);
+}
